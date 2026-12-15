@@ -10,91 +10,101 @@
 </head>
 <body id="top">
   <main>
-<section class="hero">
-<img class="face" src="images/me.png" alt="Suresh Kondepudi">
-<div>
-<h1>Suresh Kondepudi</h1>
-<p>I work on how robots sense and move.</p>
-<div class="links">
+
+    <!-- PROFILE — Edit your photo, name, introduction and links here. -->
+    <section class="hero">
+      <img class="face" src="images/me.png" alt="Suresh Kondepudi">
+      <div>
+        <h1>Suresh Kondepudi</h1>
+        <p>I work on how robots sense and move.</p>
+        <div class="links">
           <a class="out" href="mailto:ksuresh3141@gmail.com">Email</a>
           <a class="out" href="https://github.com/nsk126/">GitHub</a>
           <a class="out" href="https://www.linkedin.com/in/sureshkks/">LinkedIn</a>
-        <a href="docs/Resume.pdf">CV ↗</a>
-</div>
-</div>
-</section>
-<section id="background">
+          <a class="out" href="https://x.com/SKrish_K">X (Twitter)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="background">
       <h2>Experience &amp; education</h2>
+      <!-- TIMELINE — Copy a <dt> and its <dd> together for each new entry. -->
       <dl>
+
         <dt>Arizona State University</dt>
         <dd>My graduate work in robotics included thesis research with Dr. Nakul Gopalan in the Logos Lab in Tempe.</dd>
+
         <dt>Eternal Robotics</dt>
-        <dd>As a robotics engineer, I programmed STM32 and Texas Instruments embedded systems for guided ground robots.</dd>
+        <dd>Full-stack robotics software developer for an automated guided vehicle project and maintainer of the core software deployed on embedded Linux.</dd>
+
         <dt>Mahindra &amp; Mahindra</dt>
-        <dd>As a graduate engineer trainee, I worked on automation for an automotive manufacturing line.</dd>
+        <dd>Data and process engineer on a high-volume vehicle assembly line.</dd>
+
         <dt>Mahindra École Centrale</dt>
-        <dd>During my bachelor’s in electrical and electronics engineering, I worked with Dr. Gopinath G R on Kalman filter estimation for battery management systems.</dd>
+        <dd>Bachelor’s in Electrical and Electronics Engineering. My thesis explored how to estimate a battery’s state of charge using a Kalman filter with minimal sensor data.</dd>
       </dl>
     </section>
-<section id="projects">
-<h2>Things I’ve built</h2>
-<div class="tiles">
-<article id="p0">
-<div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/AUV_T_POOL.jpg" aria-label="Underwater pool test of the AUVMEC robot" src="media/AUV_T_POOL.mp4">
-</video>
+
+    <section id="projects">
+      <h2>Things I’ve built</h2>
+      <!-- PROJECTS — Copy an entire <article> through </article>. Give it a unique id, edit the text and update the video paths and aria-label. For a text-only project, omit the demo div. -->
+      <div class="tiles">
+
+        <article id="p0">
+          <div class="demo">
+            <video controls muted playsinline loop preload="none" poster="media/AUV_T_POOL.jpg" aria-label="Underwater pool test of the AUVMEC robot" src="media/AUV_T_POOL.mp4"></video>
           </div>
-<h3>AUVMEC</h3>
-<p>I led the electronics and software team for a semi-autonomous underwater robot.</p>
-<details>
-<summary>Technical details</summary>
-<p>As a co-founder of AUVMEC in 2020, I designed the electronics and control subsystem. I implemented high-level control algorithms and used sensor feedback to build safety checks into the vehicle.</p>
-</details>
-</article>
-<article id="p1">
-<div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/ST_PLT.jpg" aria-label="A hand tilts the base while the six actuators level the platform" src="media/ST_PLT.mp4">
-</video>
+          <h3>AUVMEC</h3>
+          <p>I led the electronics and software team for a semi-autonomous underwater robot.</p>
+          <details>
+            <summary>Technical details</summary>
+            <p>As a co-founder of AUVMEC in 2020, I designed the electronics and control subsystem. I implemented high-level control algorithms and used sensor feedback to build safety checks into the vehicle.</p>
+          </details>
+        </article>
+
+        <article id="p1">
+          <div class="demo">
+            <video controls muted playsinline loop preload="none" poster="media/ST_PLT.jpg" aria-label="A hand tilts the base while the six actuators level the platform" src="media/ST_PLT.mp4"></video>
           </div>
-<h3>Self-balancing Stewart platform</h3>
-<p>I built a six-axis robot that uses an inertial sensor to keep its platform level as the base tilts.</p>
-<details>
-<summary>Technical details</summary>
-<p>During my internship at IIT Delhi, I connected six linear actuators to an Arduino. An inertial measurement unit (IMU) provided the reference for gravity so the platform could compensate for changes in the base angle.</p>
-</details>
-</article>
-<article id="p2">
-<div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/MonoCam.jpg" aria-label="Distance estimates overlaid on a camera feed of a cup" src="media/MonoCam.mp4">
-</video>
+          <h3>Self-balancing Stewart platform</h3>
+          <p>I built a six-axis robot that uses an inertial sensor to keep its platform level as the base tilts.</p>
+          <details>
+            <summary>Technical details</summary>
+            <p>During my internship at IIT Delhi, I connected six linear actuators to an Arduino. An inertial measurement unit (IMU) provided the reference for gravity so the platform could compensate for changes in the base angle.</p>
+          </details>
+        </article>
+
+        <article id="p2">
+          <div class="demo">
+            <video controls muted playsinline loop preload="none" poster="media/MonoCam.jpg" aria-label="Distance estimates overlaid on a camera feed of a cup" src="media/MonoCam.mp4"></video>
           </div>
-<h3>Monocular depth estimation</h3>
-<p>I paired a phone camera with its motion sensors to estimate distance using a single lens.</p>
-<details>
-<summary>Technical details</summary>
-<p>I used affine homography to describe how the image changed as the phone moved, then combined that information with inertial measurements in a Kalman filter. I compared the estimates with VINS-Mono and ROVIO.</p>
-</details>
-</article>
-<article id="p3">
-<div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/OpenGL-IMU.jpg" aria-label="A rendered 3D object rotates with the measured orientation" src="media/OpenGL-IMU.mp4">
-</video>
+          <h3>Monocular depth estimation</h3>
+          <p>I paired a phone camera with its motion sensors to estimate distance using a single lens.</p>
+          <details>
+            <summary>Technical details</summary>
+            <p>I used affine homography to describe how the image changed as the phone moved, then combined that information with inertial measurements in a Kalman filter. I compared the estimates with VINS-Mono and ROVIO.</p>
+          </details>
+        </article>
+
+        <article id="p3">
+          <div class="demo">
+            <video controls muted playsinline loop preload="none" poster="media/OpenGL-IMU.jpg" aria-label="A rendered 3D object rotates with the measured orientation" src="media/OpenGL-IMU.mp4"></video>
           </div>
-<h3>Visualizing orientation in OpenGL</h3>
-<p>I built a live 3D view that mirrors the orientation of a handheld device.</p>
-<details>
-<summary>Technical details</summary>
-<p>An RP2040 microcontroller collected data from the IMU. I implemented orientation filters to smooth the estimated motion and used OpenGL to show how the estimate changed as the device rotated.</p>
-</details>
-</article>
-</div>
-</section>
-</main>
-<footer>
-    <a href="mailto:ksuresh3141@gmail.com">ksuresh3141@gmail.com</a>
-    <a href="https://github.com/jonbarron/jonbarron_website">Original template by Jon Barron</a>
+          <h3>Visualizing orientation in OpenGL</h3>
+          <p>I built a live 3D view that mirrors the orientation of a handheld device.</p>
+          <details>
+            <summary>Technical details</summary>
+            <p>An RP2040 microcontroller collected data from the IMU. I implemented orientation filters to smooth the estimated motion and used OpenGL to show how the estimate changed as the device rotated.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <a href="#top">Back to top ↑</a>
   </footer>
+
   <script>
     // Keep the static poster until the visitor chooses to play a demo.
     for (const video of document.querySelectorAll('video')) {
