@@ -50,13 +50,14 @@
 
     <section id="projects">
       <h2>Things I’ve built</h2>
-      <!-- PROJECTS — Copy an entire <article> through </article>. Give it a unique id, edit the text and update the video paths and aria-label. For a text-only project, omit the demo div. -->
+      <!-- PROJECTS — Copy an entire <article> through </article>. Give it a unique id, edit the text and update the GIF path, still image and alt text. For a text-only project, omit the demo picture. -->
       <div class="tiles">
 
         <article id="p0">
-          <div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/AUV_T_POOL.jpg" aria-label="Underwater pool test of the AUVMEC robot" src="media/AUV_T_POOL.mp4"></video>
-          </div>
+          <picture class="demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="media/AUV_T_POOL.jpg">
+            <img loading="lazy" src="images/AUV_T_POOL.gif" alt="Underwater pool test of the AUVMEC robot">
+          </picture>
           <h3>AUVMEC</h3>
           <p>I led the electronics and software team for a semi-autonomous underwater robot.</p>
           <details>
@@ -66,9 +67,10 @@
         </article>
 
         <article id="p1">
-          <div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/ST_PLT.jpg" aria-label="A hand tilts the base while the six actuators level the platform" src="media/ST_PLT.mp4"></video>
-          </div>
+          <picture class="demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="media/ST_PLT.jpg">
+            <img loading="lazy" src="images/ST_PLT.gif" alt="A hand tilts the base while the six actuators level the platform">
+          </picture>
           <h3>Self-balancing Stewart platform</h3>
           <p>I built a six-axis robot that uses an inertial sensor to keep its platform level as the base tilts.</p>
           <details>
@@ -78,9 +80,10 @@
         </article>
 
         <article id="p2">
-          <div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/MonoCam.jpg" aria-label="Distance estimates overlaid on a camera feed of a cup" src="media/MonoCam.mp4"></video>
-          </div>
+          <picture class="demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="media/MonoCam.jpg">
+            <img loading="lazy" src="images/MonoCam.gif" alt="Distance estimates overlaid on a camera feed of a cup">
+          </picture>
           <h3>Monocular depth estimation</h3>
           <p>I paired a phone camera with its motion sensors to estimate distance using a single lens.</p>
           <details>
@@ -90,9 +93,10 @@
         </article>
 
         <article id="p3">
-          <div class="demo">
-            <video controls muted playsinline loop preload="none" poster="media/OpenGL-IMU.jpg" aria-label="A rendered 3D object rotates with the measured orientation" src="media/OpenGL-IMU.mp4"></video>
-          </div>
+          <picture class="demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="media/OpenGL-IMU.jpg">
+            <img loading="lazy" src="images/OpenGL-IMU.gif" alt="A rendered 3D object rotates with the measured orientation">
+          </picture>
           <h3>Visualizing orientation in OpenGL</h3>
           <p>I built a live 3D view that mirrors the orientation of a handheld device.</p>
           <details>
@@ -107,23 +111,5 @@
   <footer>
     <a href="#top">Back to top ↑</a>
   </footer>
-
-  <script>
-    // Keep the static poster until the visitor chooses to play a demo.
-    for (const video of document.querySelectorAll('video')) {
-      const play = document.createElement('button');
-      play.setAttribute('aria-label', 'Play demo: ' + video.getAttribute('aria-label'));
-      video.controls = false;
-      video.after(play);
-      play.onclick = () => {
-        video.controls = true;
-        play.remove();
-        video.focus();
-        video.play().catch(() => { video.controls = true; });
-      };
-    }
-  document.addEventListener("toggle", e=>{if(e.target.tagName==="DETAILS"&&!e.target.open)e.target.querySelector("video")?.pause()},true);
-
-</script>
 </body>
 </html>
